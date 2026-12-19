@@ -51,3 +51,6 @@ PawCare-Aqua-Smart-Habitat/
 
 ## License & Intellectual Property Notice
 This repository provides public documentation, hardware architecture, and system specifications for academic and portfolio demonstration. Proprietary firmware source code and cloud deployment credentials are maintained privately.
+
+Youtube Link
+https://youtu.be/1YgXyylHEkQ
