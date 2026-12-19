@@ -1,0 +1,19 @@
+{
+  "device_id": "PAWCARE_AQUA_01",
+  "wifi": {
+    "ssid": "YOUR_WIFI_SSID",
+    "password": "YOUR_WIFI_PASSWORD"
+  },
+  "mqtt": {
+    "broker": "broker.example.com",
+    "port": 8883,
+    "use_tls": true,
+    "username": "YOUR_MQTT_USER",
+    "password": "YOUR_MQTT_PASSWORD"
+  },
+  "failsafe": {
+    "offline_timeout_sec": 15,
+    "default_air_pump_on": true,
+    "default_heater_on": true
+  }
+}
