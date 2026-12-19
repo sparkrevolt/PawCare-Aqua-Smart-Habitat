@@ -1,0 +1,27 @@
+# Exclude proprietary firmware & compiled binaries
+*.ino
+*.cpp
+*.c
+*.h
+*.bin
+*.elf
+.pio/
+build/
+
+# Exclude real credentials, keys, and personal configs
+config.json
+secrets.h
+*.pem
+*.key
+*.crt
+.env
+
+# Exclude live web app files containing personal payment/contact details
+index.html
+
+# Exclude OS, Android Studio, and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.apk
